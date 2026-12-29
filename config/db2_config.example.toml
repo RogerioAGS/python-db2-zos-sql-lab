@@ -1,0 +1,5 @@
+﻿[db2_zos]
+database = "DSN_DB2_ZOS"
+hostname = "host.exemplo.local"
+port = 446
+schema = "SYSIBM"
