@@ -22,7 +22,5 @@ python-db2-zos-sql-lab/
 ├── requirements.txt
 └── README.md
 ```
-## 🏷️ Tópicos Sugeridos no GitHub
 
-`python` `db2` `zos` `mainframe` `sql` `ibm-db` `etl`
 
